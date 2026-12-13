@@ -80,9 +80,9 @@ cp -R scripts/* ~/OS/scripts/
 
 Open the Claude desktop app, click the `</>` icon, then **New**. Set the environment dropdown from Auto to **Local**. Click **Open folder**, choose `~/OS`, and **Trust** it.
 
-> **SCREENSHOT 4** , the Code tab with the `</>` icon circled.
-> **SCREENSHOT 5** , the environment dropdown with Local circled.
-> **SCREENSHOT 6** , the Open folder dialog with the OS folder selected.
+> **SCREENSHOT 4** , the Code tab with the `</>` icon circled. Record this one as a GIF zooming into the icon.
+> **SCREENSHOT 5** , the environment dropdown with Local circled. GIF, zooming into the Local row.
+> **SCREENSHOT 6** , the Open folder dialog with the OS folder selected. GIF, zooming into the Trust button.
 
 **Done when:** a Code session is open showing `OS` as the folder name.
 
@@ -111,7 +111,7 @@ git clone https://github.com/mist-ceo/skills-kit.git ~/skills-kit && bash ~/skil
 
 Or keep your skills inside the OS at `~/OS/skills/` and run `bash scripts/sync-skills.sh` after every edit. That is the better long term home, because your skills should evolve with your context.
 
-> **SCREENSHOT 8** , a Claude Code session with `/` typed and the skill list showing.
+> **SCREENSHOT 8** , a Claude Code session with `/` typed and the skill list showing. GIF, zooming into the list as it opens.
 
 ---
 
@@ -192,9 +192,13 @@ You will want to hand pieces to clients or a team without handing over everythin
 
 `scripts/publish-guard-example.sh` is the template. Adjust the name list, never delete the guard. It will catch you, and the one time it catches you is worth every false positive.
 
-> **SCREENSHOT 13** , the publish log showing a BLOCKED line, so the reader sees the guard working.
+> **SCREENSHOT 13** , the publish log showing a BLOCKED line, so the reader sees the guard working. GIF, zooming into the BLOCKED line.
 
 ---
+
+## Recording your own walkthrough
+
+`scripts/make-gif.sh` records a screen region and eases into whatever you are clicking, which is how the GIFs in this guide were made. Point it at a region, give it the hotspot, perform the click slowly. `SCREENSHOTS.md` has the full list and the arguments.
 
 ## The discipline, which is the hard part
 
@@ -212,7 +216,7 @@ The structure takes an afternoon. Keeping it true is the job.
 
 - This is built for a Mac, Claude Code, and a GitHub account. The ideas port anywhere, the scripts do not.
 - Filling in `context/` properly is the whole game and it is genuinely a few hours of thinking. There is no shortcut and no template that does it for you.
-- The screenshots in this repo are slots, not images. See `SCREENSHOTS.md` for the capture list. Nothing in this repo is a fabricated screenshot.
+- The screenshots and GIFs in this repo are slots, not images. See `SCREENSHOTS.md` for the capture list and the recorder script. Nothing here is a fabricated capture.
 - None of this makes the work good. It makes the work consistent. Good is still on you.
 
 ## Licence
