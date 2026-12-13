@@ -1,7 +1,7 @@
 # Client: {NAME} ({@handle})
 
 > Copy this file to `clients/<name>/<name>.md` (lowercase first name) and fill it in. Keep it current. No em dashes.
-> Folder layout: `<name>.md`, `icp.md`, `belief-map.md`, `offer.md`, `content-plan.md`, `sales-calls/`, `strategy-calls/`, `assets/`.
+> Folder layout: `<name>.md`, `icp.md`, `belief-map.md`, `offer.md`, `sales-calls/`, `strategy-calls/`, `assets/`.
 
 ## Snapshot
 

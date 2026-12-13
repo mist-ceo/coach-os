@@ -125,7 +125,6 @@ clients/<coach>/
 ├── icp.md               who their buyer is, in that buyer's words
 ├── belief-map.md        what their audience believes that is wrong
 ├── offer.md             what they sell and for how much
-├── content-plan.md      what they post, every day
 ├── sales-calls/         every call, saved and graded
 ├── strategy-calls/      every call with you
 └── assets/              screenshots, exports, their own material
@@ -146,9 +145,10 @@ Each one reads the one before it. Skipping ahead produces generic work.
 | 2 | `icp.md` | Their intake, their DMs, their call recordings | Every other file is aimed at this person |
 | 3 | `belief-map.md` | The ICP plus their own content | Content is just belief shifting. No map, no content |
 | 4 | `offer.md` | ICP plus belief map | The offer answers the beliefs |
-| 5 | `content-plan.md` | All four above | The plan is the delivery mechanism for the beliefs |
 
-> **SCREENSHOT 11** , the five files side by side in an editor, showing the chain.
+**There is deliberately no content plan file.** A posting plan written by an AI is not worth sending. The belief map tells you the angles, then the plan gets built with the coach in the room. Use the AI to spot patterns in what they already post, not to write the calendar.
+
+> **SCREENSHOT 11** , the four files side by side in an editor, showing the chain.
 
 ### The rule that keeps it honest
 

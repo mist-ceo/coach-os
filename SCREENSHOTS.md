@@ -18,7 +18,7 @@ Capture each one at a normal window size, save it as `images/01-finder-top-level
 | 8 | `08-slash-commands.png` | A Code session with `/` typed, skill list showing | Nothing |
 | 9 | `09-client-folder.png` | One client folder, all files visible | The folder name, every other client in the sidebar |
 | 10 | `10-master-file.png` | A filled `<coach>.md`, Snapshot and Numbers sections | Name, handle, every number, the deal terms |
-| 11 | `11-five-files.png` | The five client files open side by side | Visible content, names |
+| 11 | `11-five-files.png` | The four client files open side by side | Visible content, names |
 | 12 | `12-memory.png` | `MEMORY.md` with a run of dated entries | Any entry naming a client |
 | 13 | `13-guard-blocked.png` | The publish log showing a BLOCKED line | The name that triggered it |
 

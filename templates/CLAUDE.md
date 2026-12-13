@@ -39,7 +39,7 @@ Full context: [context/founder.md](context/founder.md)
 | `context/brand-voice.md` | Tone, rules, words to use and kill | Any writing at all |
 | `context/objections.md` | What people say to avoid buying, and the answer | Sales calls, DM scripts, copy |
 | `context/stack.md` | Tools and platforms the OS is wired to | Automating, fetching data, connecting tools |
-| `content/content-principles.md` | The rules every content plan is built from | Any content work |
+| `content/content-principles.md` | The content rules. Not a plan generator: the plan gets built with the coach | Any content work |
 | `clients/` | One folder per client. Template in `clients/_TEMPLATE.md` | Any client specific work |
 | `skills/` | Reusable procedures | A repeatable task exists for this |
 | `sops/` | Written procedures for humans | Writing or changing any SOP |
