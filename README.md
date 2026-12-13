@@ -198,7 +198,7 @@ You will want to hand pieces to clients or a team without handing over everythin
 
 ## Recording your own walkthrough
 
-`scripts/make-gif.sh` records a screen region and eases into whatever you are clicking, which is how the GIFs in this guide were made. Point it at a region, give it the hotspot, perform the click slowly. `SCREENSHOTS.md` has the full list and the arguments.
+`scripts/make-gif.sh` records a screen region and eases into whatever you are clicking, which is how the GIF slots in this guide get filled. Point it at a region, give it the hotspot, perform the click slowly. `SCREENSHOTS.md` has the full list and the arguments.
 
 ## The discipline, which is the hard part
 
